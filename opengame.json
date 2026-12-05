@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opengame.io/schema/opengame.json",
+  "title": "Clockwork Climb",
+  "tagline": "A tiny wind-up automaton, a tower of ticking gears, and four seconds of rewind.",
+  "description": "A 3D precision platformer where a tiny wind-up automaton climbs a tower of ticking gears, hammers and pendulums, and can rewind the last four seconds of time to undo a missed jump. Chronoglass machines ignore the rewind, so shifting brass and glass into step becomes a puzzle.",
+  "genre": "platformer",
+  "kind": "game",
+  "build": {
+    "command": "npm run build",
+    "output": "dist"
+  },
+  "controls": "auto",
+  "players": "auto"
+}
